@@ -1,0 +1,201 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: rgb(59, 89, 152);
+    height: 75px;
+    width: 100vw;
+    position: relative;
+}
+
+.header-logo {
+    color: white;
+    font-size: 35px;
+    position: relative;
+    top: 14px;
+    left: 300px;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-weight: bold;
+}
+
+.loginform {
+    position: absolute;
+    right: 207px;
+    top: 30px;
+}
+
+.loginform>input {
+    margin-right: 5px;
+    border: 2px;
+}
+
+.loginform>button {
+    background-color: rgb(21, 92, 167);
+    color: white;
+    border: 1px solid rgb(78, 78, 78);
+}
+
+.email {
+    color: white;
+    position: relative;
+    bottom: 30px;
+    font-weight: normal;
+}
+
+.pass {
+    color: white;
+    position: relative;
+    bottom: 45px;
+    left: 181px;
+    font-weight: normal;
+}
+
+.forgotten-pass {
+    position: relative;
+    bottom: 30px;
+    left: 181px;
+    color: rgb(151, 151, 151);
+    font-weight: normal;
+}
+
+.main-heading {
+    position: absolute;
+    top: 114px;
+    right: 343px;
+}
+
+#h4 {
+    font-weight: lighter;
+    top: 55px;
+    position: absolute;
+
+}
+
+.about-heading h2 {
+    font-size: 25px;
+
+    left: 300px;
+    top: 43px;
+    position: relative;
+}
+
+.connect-people {
+    height: 220px;
+    width: 495px;
+    position: absolute;
+    top: 207px;
+    left: 300px;
+}
+
+#first-name {
+    position: absolute;
+    top: 205px;
+    right: 403px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#surname {
+    position: absolute;
+    top: 205px;
+    right: 203px;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+
+#email-phno {
+    position: absolute;
+    top: 255px;
+    right: 256px;
+    padding: 10px;
+    border-radius: 5px;
+    width: 20%;
+}
+
+#pswd {
+    position: absolute;
+    top: 304px;
+    width: 20%;
+    padding: 10px;
+    border-radius: 5px;
+    right: 256px;
+}
+
+.dob {
+    position: absolute;
+    top: 370px;
+    right: 177px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dob #dob {
+
+    width: 40px;
+    height: 20px;
+
+}
+
+.gender {
+    position: absolute;
+    top: 402px;
+    right: 477px;
+    font-weight: bold;
+}
+
+.terms-con {
+    position: absolute;
+    font-weight: normal;
+    width: 300px;
+    left: 4px;
+}
+
+input[type="submit"] {
+    position: absolute;
+    background-color: #5f9c4c;
+    color: white;
+    top: 535px;
+    right: 440px;
+    font-size: 20px;
+    padding: 12px 45px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+input[type="submit"]:hover{
+    background-color: #33731f;
+}
+
+/* .celeb{
+    position: absolute;
+    width: 300%;
+    left: 1110px;
+    bottom: 150px;
+} */
+.celeb {
+    position: absolute;
+    left: 1110px;
+    bottom: 155px;
+    white-space: nowrap;  
+    width: auto;
+}
+.footer-links{
+    position: absolute;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 12px;
+    bottom: 90px;
+    left: 550px;
+
+}
+.copyright{
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    font-size: 12px;
+}
